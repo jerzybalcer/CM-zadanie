@@ -1,0 +1,53 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InventoryManagement.WebApi", "InventoryManagement.WebApi\InventoryManagement.WebApi.csproj", "{3E801B78-771D-4EAD-918C-D8BE02378BA0}"
+	ProjectSection(ProjectDependencies) = postProject
+		{83187B71-71C3-442C-88F6-B4B08287E6CA} = {83187B71-71C3-442C-88F6-B4B08287E6CA}
+		{C2AFF906-A81E-4C54-B046-2CAEAE4B1818} = {C2AFF906-A81E-4C54-B046-2CAEAE4B1818}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InventoryManagement.Application", "InventoryManagement.Application\InventoryManagement.Application.csproj", "{C2AFF906-A81E-4C54-B046-2CAEAE4B1818}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InventoryManagement.Domain", "InventoryManagement.Domain\InventoryManagement.Domain.csproj", "{83187B71-71C3-442C-88F6-B4B08287E6CA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InventoryManagement.Infrastructure", "InventoryManagement.Infrastructure\InventoryManagement.Infrastructure.csproj", "{753F7989-1D21-4320-92D8-B2BC048C2171}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InventoryManagement.Tests", "InventoryManagement.Tests\InventoryManagement.Tests.csproj", "{1EAE2AC0-309F-182F-BC99-A3D12D7C4E4C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3E801B78-771D-4EAD-918C-D8BE02378BA0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E801B78-771D-4EAD-918C-D8BE02378BA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E801B78-771D-4EAD-918C-D8BE02378BA0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E801B78-771D-4EAD-918C-D8BE02378BA0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C2AFF906-A81E-4C54-B046-2CAEAE4B1818}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2AFF906-A81E-4C54-B046-2CAEAE4B1818}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2AFF906-A81E-4C54-B046-2CAEAE4B1818}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2AFF906-A81E-4C54-B046-2CAEAE4B1818}.Release|Any CPU.Build.0 = Release|Any CPU
+		{83187B71-71C3-442C-88F6-B4B08287E6CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{83187B71-71C3-442C-88F6-B4B08287E6CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{83187B71-71C3-442C-88F6-B4B08287E6CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{83187B71-71C3-442C-88F6-B4B08287E6CA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{753F7989-1D21-4320-92D8-B2BC048C2171}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{753F7989-1D21-4320-92D8-B2BC048C2171}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{753F7989-1D21-4320-92D8-B2BC048C2171}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{753F7989-1D21-4320-92D8-B2BC048C2171}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1EAE2AC0-309F-182F-BC99-A3D12D7C4E4C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1EAE2AC0-309F-182F-BC99-A3D12D7C4E4C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1EAE2AC0-309F-182F-BC99-A3D12D7C4E4C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1EAE2AC0-309F-182F-BC99-A3D12D7C4E4C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1F6D30D7-CF48-43E9-8030-D3426DADEBE1}
+	EndGlobalSection
+EndGlobal
